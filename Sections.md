@@ -1,0 +1,30 @@
+# Sections
+
+Valor includes a full set of Online Store 2.0 sections you can add, reorder, and
+configure in the Theme Editor.
+
+## Home page & content sections
+
+- **Image banner** — hero image with heading, text, and up to two buttons.
+- **Slideshow** — rotating slides with text and buttons.
+- **Featured collection** — a row/grid of products, with an optional full-width
+  layout and a "View all" link.
+- **Collection list** — link out to multiple collections.
+- **Featured product** — a single product with the full product-page toolkit.
+- **Image with text**, **Rich text**, **Icon columns**, **Collapsible content**,
+  **Testimonials**, **Logo list**, **Marquee**, **Newsletter**, **Promo grid**,
+  **Shop the look**, **Countdown timer**, **Separator**, and **Custom Liquid**.
+
+## Button styles
+
+Sections with buttons — Image banner, Slideshow, Rich text, Image with text,
+Promo grid, and the "View all" buttons on Featured collection and Collection
+list — offer three button styles:
+
+- **Solid** — filled button.
+- **Outline** — bordered button.
+- **Text link** — borderless, underlined text link, a clean editorial style for
+  secondary calls to action.
+
+Add to cart and checkout buttons always stay as solid/outline buttons for
+usability.
