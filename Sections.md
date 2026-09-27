@@ -11,9 +11,19 @@ configure in the Theme Editor.
   layout and a "View all" link.
 - **Collection list** — link out to multiple collections.
 - **Featured product** — a single product with the full product-page toolkit.
+- **Video** — YouTube, Vimeo, or uploaded video. It can show hero-style
+  **overlay content** (heading, subheading, and buttons) on top of the video,
+  with nine-position placement, an optional text box, and a darkening overlay.
+  The **Video hero** preset sets up a full-width autoplaying hero in one click.
 - **Image with text**, **Rich text**, **Icon columns**, **Collapsible content**,
   **Testimonials**, **Logo list**, **Marquee**, **Newsletter**, **Promo grid**,
   **Shop the look**, **Countdown timer**, **Separator**, and **Custom Liquid**.
+
+## Colour schemes
+
+Every section has a **Color scheme** setting that picks one of the schemes
+defined in **Theme settings → Colors** — for example a dark band or a subtly
+tinted highlight section.
 
 ## Button styles
 

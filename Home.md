@@ -9,11 +9,20 @@ accessories, and other visually driven product brands.
 - 🧾 Changelog: https://valortheme.com/changelog.html
 - 📄 License: https://valortheme.com/license.html
 
-**Current release:** 1.7.0
+**Current release:** 2.1.0
 
 ## Highlights
 
 - Complete Online Store 2.0 structure with JSON templates and section groups.
+- **Colour schemes** — reusable background/text schemes; four ship out of the
+  box and every section picks its own.
+- **EU legal guarantee notice** — show the official EU notice from the footer
+  and product pages, plus per-product GARAN durability labels.
+- **Product disclosures** — safety warnings and regulatory notices from Shopify
+  admin on the product page and in the cart.
+- **Ready for apps and AI agents** — Shopify's standard storefront events and
+  cart actions, so apps can change or open the cart without page reloads.
+- Shopify account sign-in in the header on desktop and mobile.
 - Product cards with **in-place colour swatch swap** — click a swatch to change
   the card image and price without leaving the page.
 - Flexible variant pickers: dropdown, boxed (segmented), minimal, and colour
@@ -23,7 +32,7 @@ accessories, and other visually driven product brands.
 - Product gallery with lightbox, multiple desktop layouts, and "filter images by
   colour".
 - A rich set of home-page sections (banner, slideshow, featured collection,
-  promo grid, shop the look, and more).
+  promo grid, shop the look, a video hero with overlay text, and more).
 - Deep Theme Editor controls for typography, colours, buttons, layout, and
   custom CSS.
 
@@ -35,6 +44,8 @@ accessories, and other visually driven product brands.
   and the in-place swap.
 - **[[Sections]]** — the building blocks for your pages.
 - **[[Product Page|Product-Page]]** — variant pickers, gallery, and blocks.
+- **[[EU Legal Guarantee|EU-Legal-Guarantee]]** — the EU legal guarantee notice
+  and GARAN labels.
 - **[[FAQ]]** — common questions and fixes.
 - **[[Changelog]]** — what changed in each release.
 - **[[Support]]** — where to get help.

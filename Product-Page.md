@@ -30,5 +30,20 @@ The quantity selector supports **default**, **underline**, **pill**, and
 
 Product-page blocks include title, price, variant picker, quantity, buy buttons,
 description (with an optional collapsible style), share, rating, inventory
-status, complementary products, custom Liquid, pickup availability, payment
-terms, unit price, size-guide pop-up, and gift-card recipient fields.
+status, complementary products, product disclosures, EU legal guarantee, custom
+Liquid, pickup availability, payment terms, unit price, size-guide pop-up, and
+gift-card recipient fields.
+
+## Product disclosures
+
+Safety warnings and regulatory notices — for example Proposition 65 or choking
+hazard warnings — are added to a product in Shopify admin. The **Product
+disclosures** block shows them automatically and stays hidden on products
+without any. Disclosures set to appear in the cart are also listed under the
+item in the cart drawer and on the cart page.
+
+## EU legal guarantee
+
+The **EU legal guarantee** block links to the EU legal guarantee notice and can
+show a producer's GARAN durability guarantee label for the product. See
+**[[EU Legal Guarantee|EU-Legal-Guarantee]]**.

@@ -33,3 +33,17 @@ a **Solid / Outline / Text link** dropdown in Image banner, Slideshow, Rich
 text, Image with text, and Promo grid. Buttons you had customized away from the
 default may reset to the default — re-pick **Outline** or **Text link** on those
 buttons after updating. Everything else keeps its look.
+
+## After updating to 2.0.0
+
+The global Background and Foreground colours were replaced by colour schemes.
+If you had customized them, set the same colours on the first scheme in
+**Theme settings → Colors**. Sections default to the first scheme.
+
+## After updating to 2.1.0
+
+No settings need checking. The default product template includes the new
+**Product disclosures** and **EU legal guarantee** blocks; if your product
+template is customized, add them in the Theme Editor. If you sell to consumers
+in the EU, upload the official notice — see
+**[[EU Legal Guarantee|EU-Legal-Guarantee]]**.

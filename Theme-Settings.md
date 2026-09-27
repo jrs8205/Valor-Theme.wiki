@@ -16,7 +16,12 @@ Open **Online Store → Themes → Customize → Theme settings** (the gear icon
 
 ## Colors
 
-- Background and foreground (text) colours drive the theme's colour system.
+- **Color schemes** — reusable schemes, each a background and a text colour.
+  Four ship out of the box (Default, Subtle, Dark, Accent); add, edit, or remove
+  schemes here. Every section, plus the header, footer, announcement bar, and
+  cart drawer, has its own **Color scheme** setting. Borders and dividers derive
+  from the chosen scheme.
+- **Input corner radius** for form fields.
 
 ## Buttons
 
@@ -35,3 +40,14 @@ Open **Online Store → Themes → Customize → Theme settings** (the gear icon
 - **Variant picker** defaults (picker style, size option style, swatch size,
   quantity style) that sections can inherit.
 - Quick add, ratings, subtitle, and sale-percentage badge options.
+
+## EU legal guarantee
+
+- **Legal guarantee notice** — upload the official EU notice from the European
+  Commission (PNG, JPG, or SVG, unmodified).
+- **Link text** — defaults to "Your legal guarantee rights".
+- **Information link** — leave blank to link to the Your Europe page in the
+  shopper's language.
+- **Show link in footer** — on by default.
+
+See **[[EU Legal Guarantee|EU-Legal-Guarantee]]**.

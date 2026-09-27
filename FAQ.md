@@ -35,3 +35,23 @@ edge.
 
 Adjust **Theme settings → Layout → Page margin (mobile)** (default 16px),
 independently from the desktop margin.
+
+### Where do I get the EU legal guarantee notice, and can I use the SVG file?
+
+Download it from the European Commission in your store's language and upload it
+unmodified in **Theme settings → EU legal guarantee**. PNG, JPG, and SVG files
+all work (the English version is published as SVG). See
+**[[EU Legal Guarantee|EU-Legal-Guarantee]]**.
+
+### A discount code shows "not valid" in the cart, but it works on its own
+
+The cart only accepts a code when Shopify applies it. If the code works alone
+but not together with an automatic discount, allow the two discounts to combine
+in Shopify admin — **both** discounts must allow combining with the other's
+type (product, order, or shipping discounts). Also check the code's product,
+customer, minimum-purchase, and market eligibility.
+
+### After updating to 2.0.0, my colours are back to the defaults
+
+2.0.0 replaced the two global colour settings with colour schemes. Set your old
+background and text colours on the first scheme in **Theme settings → Colors**.
