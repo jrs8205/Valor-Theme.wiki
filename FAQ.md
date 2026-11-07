@@ -43,13 +43,28 @@ unmodified in **Theme settings → EU legal guarantee**. PNG, JPG, and SVG files
 all work (the English version is published as SVG). See
 **[[EU Legal Guarantee|EU-Legal-Guarantee]]**.
 
-### A discount code shows "not valid" in the cart, but it works on its own
+### A discount code "can't be applied to your cart", but it works on its own
 
 The cart only accepts a code when Shopify applies it. If the code works alone
 but not together with an automatic discount, allow the two discounts to combine
 in Shopify admin — **both** discounts must allow combining with the other's
 type (product, order, or shipping discounts). Also check the code's product,
 customer, minimum-purchase, and market eligibility.
+
+### Does Valor support right-to-left languages?
+
+Yes, from 2.2.0. When your store runs in Arabic, Hebrew, or Urdu, the layout
+mirrors automatically: the cart drawer opens from the left, the mobile menu from
+the right, and arrows, sliders, galleries, and text alignment follow the reading
+direction. **Left** and **Right** alignment settings follow it too.
+
+### The cart says "Taxes included." — where does that come from?
+
+From 2.2.0 the cart tax note follows your store's tax settings: it says taxes
+(and duties) are included when your prices include them, and says what is
+calculated at checkout. "Shipping" links to your shipping policy when you have
+one. To change the wording, use **Online Store → Themes → Edit default theme
+content** and search for "tax note".
 
 ### After updating to 2.0.0, my colours are back to the defaults
 

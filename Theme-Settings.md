@@ -40,6 +40,13 @@ Open **Online Store → Themes → Customize → Theme settings** (the gear icon
 - **Variant picker** defaults (picker style, size option style, swatch size,
   quantity style) that sections can inherit.
 - Quick add, ratings, subtitle, and sale-percentage badge options.
+- **Compare-at price label** (2.2.0) — text shown before struck-through
+  compare-at prices, for example "Lowest price in the last 30 days" for EU
+  stores. Blank shows no label. See
+  **[[EU Product Information|EU-Product-Information]]**.
+- **Custom swatch colors** (2.2.0) — one option value per line,
+  `Name: color`, with up to three colours for a split swatch. See
+  **[[Product Cards & Swatches|Product-Cards-and-Swatches]]**.
 
 ## EU legal guarantee
 

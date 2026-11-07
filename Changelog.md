@@ -3,8 +3,16 @@
 The full, canonical changelog lives on the website:
 **https://valortheme.com/changelog.html**
 
+Release ZIPs from 2.2.0 on are also attached to
+[GitHub Releases](https://github.com/jrs8205/Valor-Theme/releases).
+
 ## Recent releases
 
+- **2.2.0** — Product safety block (EU GPSR) and compare-at price label (EU
+  Omnibus); custom and multicolour swatches; combined listings; right-to-left
+  layout for Arabic, Hebrew, and Urdu; cart tax note that follows the store's
+  tax settings; checkout waits for quantity saves; cart changes stay on the
+  right item when discounts re-number lines; Lighthouse accessibility 100.
 - **2.1.0** — EU legal guarantee notice and GARAN labels; product disclosures;
   Shopify standard storefront events and cart actions for apps and AI agents;
   account icon on mobile; cart updates processed in order; fixes for rejected

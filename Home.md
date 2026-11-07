@@ -8,8 +8,9 @@ accessories, and other visually driven product brands.
 - 📖 Docs: https://valortheme.com/docs.html
 - 🧾 Changelog: https://valortheme.com/changelog.html
 - 📄 License: https://valortheme.com/license.html
+- 📦 Releases: https://github.com/jrs8205/Valor-Theme/releases
 
-**Current release:** 2.1.0
+**Current release:** 2.2.0
 
 ## Highlights
 
@@ -20,13 +21,20 @@ accessories, and other visually driven product brands.
   and product pages, plus per-product GARAN durability labels.
 - **Product disclosures** — safety warnings and regulatory notices from Shopify
   admin on the product page and in the cart.
+- **EU product and price information** — a Product safety block (GPSR) and an
+  optional compare-at price label such as "Lowest price in the last 30 days".
+- **Right-to-left languages** — a mirrored layout for Arabic, Hebrew, and Urdu
+  storefronts.
 - **Ready for apps and AI agents** — Shopify's standard storefront events and
   cart actions, so apps can change or open the cart without page reloads.
 - Shopify account sign-in in the header on desktop and mobile.
 - Product cards with **in-place colour swatch swap** — click a swatch to change
   the card image and price without leaving the page.
 - Flexible variant pickers: dropdown, boxed (segmented), minimal, and colour
-  swatches, with circle or square swatch shapes.
+  swatches, with circle or square swatch shapes, plus **custom and multicolour
+  swatches** set in Theme settings.
+- **Combined listings** — option values that belong to a sibling product open
+  that product.
 - Cart drawer with discount codes and order notes, AJAX filtering and sorting,
   and predictive search.
 - Product gallery with lightbox, multiple desktop layouts, and "filter images by
@@ -46,6 +54,8 @@ accessories, and other visually driven product brands.
 - **[[Product Page|Product-Page]]** — variant pickers, gallery, and blocks.
 - **[[EU Legal Guarantee|EU-Legal-Guarantee]]** — the EU legal guarantee notice
   and GARAN labels.
+- **[[EU Product Information|EU-Product-Information]]** — product safety block,
+  compare-at price label, and the cart tax note.
 - **[[FAQ]]** — common questions and fixes.
 - **[[Changelog]]** — what changed in each release.
 - **[[Support]]** — where to get help.

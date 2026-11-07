@@ -1,10 +1,13 @@
 # Installation
 
-Valor is delivered as a theme ZIP from [valortheme.com](https://valortheme.com).
+Valor is delivered as a theme ZIP from [valortheme.com](https://valortheme.com)
+and, from 2.2.0 on, from
+[GitHub Releases](https://github.com/jrs8205/Valor-Theme/releases/latest). Both
+carry the same file; its SHA-256 checksum is listed with each release.
 
 ## Install the theme
 
-1. Download the latest `Valor-x.y.z.zip` from the website.
+1. Download the latest `valor-vx.y.z.zip` from the website or GitHub Releases.
 2. In your Shopify admin, go to **Online Store → Themes**.
 3. Click **Add theme → Upload zip file**, choose the ZIP, and upload.
 4. Valor is added as an **unpublished** theme. Click **Customize** to open the
@@ -18,7 +21,7 @@ Valor is delivered as a theme ZIP from [valortheme.com](https://valortheme.com).
 
 Shopify does not update uploaded themes in place, so an update is a new upload:
 
-1. Upload the new `Valor-x.y.z.zip` as above (it arrives unpublished).
+1. Upload the new `valor-vx.y.z.zip` as above (it arrives unpublished).
 2. Re-apply your settings and content, or use the Theme Editor to copy over your
    customizations, then preview.
 3. Publish the updated theme when ready.
@@ -47,3 +50,16 @@ No settings need checking. The default product template includes the new
 template is customized, add them in the Theme Editor. If you sell to consumers
 in the EU, upload the official notice — see
 **[[EU Legal Guarantee|EU-Legal-Guarantee]]**.
+
+## After updating to 2.2.0
+
+No settings need checking. To use the new features, open **Theme settings →
+Products** (compare-at price label, custom swatch colors) and add the **Product
+safety** block to your product template — see
+**[[EU Product Information|EU-Product-Information]]**.
+
+- If you edited the cart text "Taxes and shipping calculated at checkout." under
+  **Online Store → Themes → Edit default theme content**, enter your wording
+  again under the new cart tax note texts.
+- Right-to-left stores: **Left** and **Right** alignment settings now mirror in
+  right-to-left languages, like Shopify's own themes.
