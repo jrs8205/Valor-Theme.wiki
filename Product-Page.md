@@ -15,7 +15,8 @@ override them.
 
 ## Gallery
 
-- Multiple desktop layouts, including a single-column layout.
+- Multiple desktop layouts, including a single-column layout and **Two columns**
+  (2.2.1): every image two per row, with an odd last image centred.
 - **Filter images by colour** — when enabled, selecting a colour shows only that
   colour's images. Colour matching ignores separators, so `Navy-White`,
   `Navy White`, and `Navy/White` all match.

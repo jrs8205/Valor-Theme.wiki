@@ -31,6 +31,10 @@ Both links open the full notice in a pop-up, with:
 The text version is in English. If your notice is in another language,
 translate it under **Online Store → Themes → Edit default theme content**.
 
+On phones (2.2.1) the notice opens at a legible size. Where it is wider than the
+screen, shoppers scroll sideways, guided by a hint, or tap **Show the whole
+notice** for an overview and **Show at readable size** to go back.
+
 ## GARAN durability guarantee label
 
 If a **producer** offers a free guarantee on the **whole product** for **longer

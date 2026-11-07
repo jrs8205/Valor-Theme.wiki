@@ -4,7 +4,9 @@ Open **Online Store → Themes → Customize → Theme settings** (the gear icon
 
 ## Layout
 
-- **Page width** — Compact, Narrow, or Wide maximum content width.
+- **Page width** — Compact, Standard, Wide, or Full width (2.2.1). Every section
+  follows it; Full width fills the screen, keeping the page margins. Standard was
+  called Narrow before 2.2.1.
 - **Page margin (desktop)** — side margin on screens 750px and wider.
 - **Page margin (mobile)** — side margin on screens under 750px (default 16px),
   set independently from desktop. Lower values give products more room on phones.
@@ -20,7 +22,9 @@ Open **Online Store → Themes → Customize → Theme settings** (the gear icon
   Four ship out of the box (Default, Subtle, Dark, Accent); add, edit, or remove
   schemes here. Every section, plus the header, footer, announcement bar, and
   cart drawer, has its own **Color scheme** setting. Borders and dividers derive
-  from the chosen scheme.
+  from the chosen scheme. From 2.2.1 a section's scheme fills its whole row from
+  edge to edge, and the header's scheme colours the whole header bar and its
+  menu drawer.
 - **Input corner radius** for form fields.
 
 ## Buttons

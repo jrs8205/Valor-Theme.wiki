@@ -10,13 +10,19 @@ accessories, and other visually driven product brands.
 - 📄 License: https://valortheme.com/license.html
 - 📦 Releases: https://github.com/jrs8205/Valor-Theme/releases
 
-**Current release:** 2.2.0
+**Current release:** 2.2.1
 
 ## Highlights
 
 - Complete Online Store 2.0 structure with JSON templates and section groups.
 - **Colour schemes** — reusable background/text schemes; four ship out of the
-  box and every section picks its own.
+  box, every section picks its own, and the scheme fills the section's whole
+  row from edge to edge.
+- **Collection banner video** — a muted, looping banner video with a separate
+  phone video; each collection can have its own videos through collection
+  metafields.
+- **Drawer menu on desktop**, header and filter bar line settings, and a page
+  width from Compact to Full width.
 - **EU legal guarantee notice** — show the official EU notice from the footer
   and product pages, plus per-product GARAN durability labels.
 - **Product disclosures** — safety warnings and regulatory notices from Shopify
@@ -52,6 +58,8 @@ accessories, and other visually driven product brands.
   and the in-place swap.
 - **[[Sections]]** — the building blocks for your pages.
 - **[[Product Page|Product-Page]]** — variant pickers, gallery, and blocks.
+- **[[Collection Page|Collection-Page]]** — banner video, filters, and the filter
+  bar lines.
 - **[[EU Legal Guarantee|EU-Legal-Guarantee]]** — the EU legal guarantee notice
   and GARAN labels.
 - **[[EU Product Information|EU-Product-Information]]** — product safety block,

@@ -6,6 +6,7 @@
 - [[Product Cards & Swatches|Product-Cards-and-Swatches]]
 - [[Sections]]
 - [[Product Page|Product-Page]]
+- [[Collection Page|Collection-Page]]
 - [[EU Legal Guarantee|EU-Legal-Guarantee]]
 - [[EU Product Information|EU-Product-Information]]
 - [[FAQ]]

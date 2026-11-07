@@ -63,3 +63,18 @@ safety** block to your product template — see
   again under the new cart tax note texts.
 - Right-to-left stores: **Left** and **Right** alignment settings now mirror in
   right-to-left languages, like Shopify's own themes.
+
+## After updating to 2.2.1
+
+No settings need changing. Check these after updating:
+
+- **Page width Standard or Wide:** sections that ignored the setting now follow
+  it, so they get wider on large screens. Compact (the default) is unchanged.
+- **Non-default colour schemes:** sections with a colour scheme other than the
+  page's now colour their whole row from edge to edge.
+- **Header scheme:** if the header uses a colour scheme other than the first
+  one, the header bar and the menu drawer now use that scheme.
+
+New options: the collection banner video (see **[[Collection Page|Collection-Page]]**),
+**Use drawer menu on desktop** and **Bottom border** in the header, and **Full
+width** under **Theme settings → Layout → Page width**.

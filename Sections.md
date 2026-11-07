@@ -23,7 +23,19 @@ configure in the Theme Editor.
 
 Every section has a **Color scheme** setting that picks one of the schemes
 defined in **Theme settings → Colors** — for example a dark band or a subtly
-tinted highlight section.
+tinted highlight section. The scheme fills the section's whole row from edge to
+edge, while the content stays within the page width.
+
+## Header
+
+- **Use drawer menu on desktop** (2.2.1) — the menu links move behind a menu
+  button at the start of the header, which opens the menu in a drawer, as on
+  phones. Search, account, cart, and the country and language selectors stay in
+  the header.
+- **Bottom border** (2.2.1) — **Thickness** 0–6 px (0 removes the line) and
+  **Color** (empty uses the colour scheme's border colour).
+- The menu drawer shows up to three menu levels. Mega menu links and promos
+  appear in the drawer too.
 
 ## Button styles
 

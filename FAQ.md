@@ -66,6 +66,20 @@ calculated at checkout. "Shipping" links to your shipping policy when you have
 one. To change the wording, use **Online Store → Themes → Edit default theme
 content** and search for "tax note".
 
+### Can each collection have its own banner video?
+
+Yes, from 2.2.1. Add the collection metafields `custom.banner_video` and
+`custom.banner_video_mobile` (type File, videos) under **Settings → Metafields
+and metaobjects → Collections**, then upload the videos on the collection's page.
+Valor uses them automatically; the videos chosen in the Theme Editor stay the
+default for the other collections. See **[[Collection Page|Collection-Page]]**.
+
+### My dark section's colour now reaches the screen edges
+
+From 2.2.1 a section's colour scheme fills its whole row, as in Shopify's own
+themes; the content stays within the page width. To keep a section the same
+colour as the page, give it the page's colour scheme.
+
 ### After updating to 2.0.0, my colours are back to the defaults
 
 2.0.0 replaced the two global colour settings with colour schemes. Set your old

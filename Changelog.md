@@ -8,6 +8,12 @@ Release ZIPs from 2.2.0 on are also attached to
 
 ## Recent releases
 
+- **2.2.1** — Collection banner video with a separate phone video and
+  per-collection videos from metafields; drawer menu option for desktop; header
+  bottom border and filter bar line settings; colour schemes fill the whole row;
+  Full width page option followed by every section; two-column product gallery;
+  EU legal guarantee notice legible on phones; every shopper-facing text
+  translatable.
 - **2.2.0** — Product safety block (EU GPSR) and compare-at price label (EU
   Omnibus); custom and multicolour swatches; combined listings; right-to-left
   layout for Arabic, Hebrew, and Urdu; cart tax note that follows the store's
