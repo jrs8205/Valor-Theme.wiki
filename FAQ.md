@@ -1,5 +1,13 @@
 # FAQ
 
+### Where do I report a bug or suggest an idea?
+
+On the public [feedback board](https://valortheme.com/feedback). No account is
+needed, and others can add to a post and vote. From 2.2.2, **Theme settings →
+Help & feedback** in the Theme Editor links to it with your Valor version
+filled in. Private questions go through the
+[contact form](https://valortheme.com/#contact).
+
 ### Colour swatches aren't showing on my product cards
 
 1. Turn on **Theme settings → Products → Show color swatches**.

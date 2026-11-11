@@ -2,7 +2,11 @@
 
 - **Questions:** use the contact form at
   [valortheme.com](https://valortheme.com/#contact).
-- **Bug reports & accessibility findings:** open a GitHub issue on
+- **Bug reports and ideas:** post them on the public
+  [feedback board](https://valortheme.com/feedback). No account is needed, and
+  others can add to a post and vote. In the Theme Editor, **Theme settings →
+  Help & feedback** links to it with your Valor version filled in.
+- **Reproducible bugs & accessibility findings:** you can also open a GitHub issue on
   [jrs8205/Valor-Theme](https://github.com/jrs8205/Valor-Theme/issues) with clear
   steps to reproduce.
 - **Security issues:** please do not report publicly — follow the disclosure

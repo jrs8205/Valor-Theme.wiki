@@ -2,6 +2,13 @@
 
 Open **Online Store → Themes → Customize → Theme settings** (the gear icon).
 
+## Help & feedback (2.2.2)
+
+The first group shows the installed Valor version and links to the changelog,
+the documentation, the contact form, and the public
+[feedback board](https://valortheme.com/feedback). The board link fills in your
+Valor version. The group has no settings to save.
+
 ## Layout
 
 - **Page width** — Compact, Standard, Wide, or Full width (2.2.1). Every section

@@ -64,6 +64,11 @@ safety** block to your product template — see
 - Right-to-left stores: **Left** and **Right** alignment settings now mirror in
   right-to-left languages, like Shopify's own themes.
 
+## After updating to 2.2.2
+
+Nothing to check. The update adds the **Help & feedback** group at the top of
+**Theme settings** and changes nothing on the storefront.
+
 ## After updating to 2.2.1
 
 No settings need changing. Check these after updating:

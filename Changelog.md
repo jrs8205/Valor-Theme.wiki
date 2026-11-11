@@ -8,6 +8,11 @@ Release ZIPs from 2.2.0 on are also attached to
 
 ## Recent releases
 
+- **2.2.2** — Help & feedback group in Theme settings: the installed version
+  and links to the changelog, the documentation, the contact form, and the
+  [feedback board](https://valortheme.com/feedback) with the version filled in.
+  The theme's documentation and support links open the docs and the board.
+  Nothing changes on the storefront.
 - **2.2.1** — Collection banner video with a separate phone video and
   per-collection videos from metafields; drawer menu option for desktop; header
   bottom border and filter bar line settings; colour schemes fill the whole row;

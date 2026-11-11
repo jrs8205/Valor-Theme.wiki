@@ -7,10 +7,11 @@ accessories, and other visually driven product brands.
 - 🛍️ Live demo: https://valor-theme.myshopify.com
 - 📖 Docs: https://valortheme.com/docs.html
 - 🧾 Changelog: https://valortheme.com/changelog.html
+- 💬 Bug reports and ideas: https://valortheme.com/feedback
 - 📄 License: https://valortheme.com/license.html
 - 📦 Releases: https://github.com/jrs8205/Valor-Theme/releases
 
-**Current release:** 2.2.1
+**Current release:** 2.2.2
 
 ## Highlights
 
