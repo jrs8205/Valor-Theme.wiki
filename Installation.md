@@ -64,6 +64,28 @@ safety** block to your product template — see
 - Right-to-left stores: **Left** and **Right** alignment settings now mirror in
   right-to-left languages, like Shopify's own themes.
 
+## After updating to 2.3.0
+
+No settings need changing. Check these after updating:
+
+- **Buttons over a picture:** in Image banners and Video sections with the text
+  on the picture, and on Promo grid cards, a button that takes its colour from
+  the colour scheme is now drawn in the colour of the text over the picture.
+  With no colours set in **Theme settings → Buttons**, those buttons change
+  colour. Set the section's own button colours if you want another look — see
+  **[[Sections]]**.
+- **Own scripts:** if a script of your own calls `valorToggleFooterColumn`, it
+  stops working; the footer's columns now fold with a button of their own.
+
+Changed for every store: the header search panel is a centred column on
+desktop, the EU legal guarantee notice has zoom buttons, buttons use the
+theme's font, and a sale price in red is a readable red on every colour scheme.
+
+New options: the **[[Lookbook]]** and **Footer bar** sections (see
+**[[Footer]]**), the Footer's new settings, and three button colours in every
+section with a button. Every new setting starts with the behaviour the theme
+had before.
+
 ## After updating to 2.2.2
 
 Nothing to check. The update adds the **Help & feedback** group at the top of

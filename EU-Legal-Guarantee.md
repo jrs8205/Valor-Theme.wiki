@@ -35,6 +35,14 @@ On phones (2.2.1) the notice opens at a legible size. Where it is wider than the
 screen, shoppers scroll sideways, guided by a hint, or tap **Show the whole
 notice** for an overview and **Show at readable size** to go back.
 
+From 2.3.0 the pop-up has a bar of buttons above the notice, on desktop and
+phones: **−** and **+** zoom the notice out and in, and **Show the whole
+notice** / **Show at readable size** switch between the overview and the
+readable size.
+
+The **Footer bar** section has a **Legal guarantee link** block that opens the
+same pop-up — see **[[Footer]]**.
+
 ## GARAN durability guarantee label
 
 If a **producer** offers a free guarantee on the **whole product** for **longer

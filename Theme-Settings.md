@@ -40,6 +40,10 @@ Valor version. The group has no settings to save.
 - **Border width** and **Corner radius**.
 - The **Text link** button style (borderless, underlined) is chosen per section
   — see **[[Sections]]** — not globally.
+- From 2.3.0 every section with a button can override these colours with its
+  own **Button background**, **Button text**, and **Button border** — see
+  **[[Sections]]**. Buttons use the theme's font instead of the browser's own
+  button font.
 
 ## Products
 

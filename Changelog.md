@@ -8,6 +8,13 @@ Release ZIPs from 2.2.0 on are also attached to
 
 ## Recent releases
 
+- **2.3.0** — Lookbook section (a row of looks with product cards that add to
+  the cart, four desktop layouts); Footer bar section built from blocks; Footer
+  column heading style, folding on phones, Social icons column, and copyright
+  line; button colours for every section with a button; buttons over a picture
+  follow the text there; the header search panel is a centred column; sale
+  price legible on every colour scheme; zoom buttons on the EU legal guarantee
+  notice; buttons use the theme's font.
 - **2.2.2** — Help & feedback group in Theme settings: the installed version
   and links to the changelog, the documentation, the contact form, and the
   [feedback board](https://valortheme.com/feedback) with the version filled in.

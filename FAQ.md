@@ -8,6 +8,22 @@ Help & feedback** in the Theme Editor links to it with your Valor version
 filled in. Private questions go through the
 [contact form](https://valortheme.com/#contact).
 
+### After updating to 2.3.0, the buttons on my banner changed colour
+
+From 2.3.0 a button over a picture — in the Image banner and the Video section
+when the text sits on the picture, and on Promo grid cards — takes the colour
+of the text over the picture when its colour comes from the colour scheme. To
+choose the colours yourself, set **Button background**, **Button text**, and
+**Button border** in that section (per slide or card in the Slideshow and the
+Promo grid), or in **Theme settings → Buttons** for the whole theme. See
+**[[Sections]]**.
+
+### Can I add the variant to a Lookbook card?
+
+Yes. Fill in the look's **Variant** with the variant ID, or paste a product link
+that contains `?variant=`. The card then names that variant, shows its price,
+and adds it to the cart. See **[[Lookbook]]**.
+
 ### Colour swatches aren't showing on my product cards
 
 1. Turn on **Theme settings → Products → Show color swatches**.

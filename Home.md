@@ -11,11 +11,19 @@ accessories, and other visually driven product brands.
 - 📄 License: https://valortheme.com/license.html
 - 📦 Releases: https://github.com/jrs8205/Valor-Theme/releases
 
-**Current release:** 2.2.2
+**Current release:** 2.3.0
 
 ## Highlights
 
 - Complete Online Store 2.0 structure with JSON templates and section groups.
+- **Lookbook** (2.3.0) — a sideways row of looks, each a photograph with its
+  product's card under it: name, price, and a button that adds the product, or
+  an exact variant, to the cart.
+- **Footer bar** (2.3.0) — a bar of blocks above or below the footer: logo,
+  text, menu, policy links, country and language selectors, payment and social
+  icons, and the legal guarantee link, each placed left, centre, or right.
+- **Button colours per section** (2.3.0) — every section with a button can set
+  its own button background, text, and border colours.
 - **Colour schemes** — reusable background/text schemes; four ship out of the
   box, every section picks its own, and the scheme fills the section's whole
   row from edge to edge.
@@ -57,7 +65,10 @@ accessories, and other visually driven product brands.
 - **[[Theme Settings|Theme-Settings]]** — global controls in the Theme Editor.
 - **[[Product Cards & Swatches|Product-Cards-and-Swatches]]** — colour swatches
   and the in-place swap.
-- **[[Sections]]** — the building blocks for your pages.
+- **[[Sections]]** — the building blocks for your pages, button styles, and
+  button colours.
+- **[[Lookbook]]** — the row of looks with product cards.
+- **[[Footer]]** — Footer settings and the Footer bar section.
 - **[[Product Page|Product-Page]]** — variant pickers, gallery, and blocks.
 - **[[Collection Page|Collection-Page]]** — banner video, filters, and the filter
   bar lines.
