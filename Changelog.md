@@ -32,7 +32,7 @@ Release ZIPs from 2.2.0 on are also attached to
   tax settings; checkout waits for quantity saves; cart changes stay on the
   right item when discounts re-number lines; Lighthouse accessibility 100.
 - **2.1.0** — EU legal guarantee notice and GARAN labels; product disclosures;
-  Shopify standard storefront events and cart actions for apps and AI agents;
+  Shopify standard storefront events and cart actions for apps and integrations;
   account icon on mobile; cart updates processed in order; fixes for rejected
   discount codes, partial adds, and the browser Back button.
 - **2.0.0** — Colour schemes (breaking: replaces the two global colours);

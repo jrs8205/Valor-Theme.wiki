@@ -40,7 +40,7 @@ accessories, and other visually driven product brands.
   optional compare-at price label such as "Lowest price in the last 30 days".
 - **Right-to-left languages** — a mirrored layout for Arabic, Hebrew, and Urdu
   storefronts.
-- **Ready for apps and AI agents** — Shopify's standard storefront events and
+- **Ready for apps and integrations** — Shopify's standard storefront events and
   cart actions, so apps can change or open the cart without page reloads.
 - Shopify account sign-in in the header on desktop and mobile.
 - Product cards with **in-place colour swatch swap** — click a swatch to change
