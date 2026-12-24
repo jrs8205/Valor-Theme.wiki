@@ -2,7 +2,7 @@
 
 ### How do I update from 2.x?
 
-Upload **valor-v3.0.0.zip** as a new, unpublished theme. A new upload starts with its own defaults. Check sizes and lines. If you brought over old templates or settings files, check saved text and the blog post template too. Follow [Upgrading from Valor 2.x](Upgrading-to-3.0) before publishing.
+Upload **valor-v3.0.1.zip** as a new, unpublished theme. A new upload starts with its own defaults. Check sizes and lines. If you brought over old templates or settings files, check saved text and the blog post template too. Follow [Upgrading from Valor 2.x](Upgrading-to-3.0) before publishing.
 
 ### Where do I report a bug or suggest an idea?
 

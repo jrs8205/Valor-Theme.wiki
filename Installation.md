@@ -1,14 +1,16 @@
 # Installation
 
-Download **valor-v3.0.0.zip** from [valortheme.com](https://valortheme.com/) or [GitHub Releases](https://github.com/jrs8205/Valor-Theme/releases/tag/v3.0.0). Use the attached theme ZIP. The source archive includes other files. The [Valor Free License](https://valortheme.com/license.html) covers one Shopify store per download.
+Download **valor-v3.0.1.zip** from [valortheme.com](https://valortheme.com/) or [GitHub Releases](https://github.com/jrs8205/Valor-Theme/releases/tag/v3.0.1). Use the attached theme ZIP. The source archive includes other files. The [Valor Free License](https://valortheme.com/license.html) covers one Shopify store per download.
 
 1. In Shopify admin, go to **Online Store → Themes → Add theme → Upload zip file** and choose the ZIP.
 2. Open the new, unpublished theme in the Theme Editor. Choose your fonts, logo, menus and colors. Open the home page sections and select your own images, collections and products. Save.
 3. Preview a collection, a product with options and the cart on a phone and a computer. Check the languages you sell in. Publish when ready.
 
-## Updating to 3.0.0
+If you’re upgrading from 3.0.0, you don’t need to check your settings.
 
-A new upload starts with its own defaults. This major update needs a settings check. If you brought over old templates or settings files, review saved text and the blog post template too. Follow [Upgrading from Valor 2.x](Upgrading-to-3.0) before publishing.
+## Updating from 2.x
+
+Valor 3.0.0 is a major update. A new upload starts with its own defaults. Check your settings. If you brought over old templates or settings files, review saved text and the blog post template too. Follow [Upgrading from Valor 2.x](Upgrading-to-3.0) before publishing.
 
 ---
 

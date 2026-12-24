@@ -5,6 +5,9 @@ Choose **Add section** on the template you want to edit. Availability depends on
 ## Home page and content
 
 - **Image banner**, **Slideshow** and **Promo grid** put calls to action alongside photography. Set colors per slide or card where available.
+
+  In **Promo grid**, set **Columns on mobile** to **1 column** (the default) or **2 columns** for screens narrower than 750 px. With two columns, **Standard** and **Tall** cards each take one column. **Wide** and **Large** cards fill the row. **Image ratio** sets the minimum height. A card grows taller if its text needs more room. If the text size leaves too little room for two columns, the grid uses one.
+
 - **Video** accepts Shopify video, YouTube or Vimeo. **Video hero** is another preset for Video. A video a shopper started pauses under the cart drawer, menu or search.
 - **Featured collection** can show a grid with a View all button. **Collection list** links to chosen collections. Set **Collection title alignment**, **Shop now text**, **Shop now alignment** and **Show arrow**. For View all, choose **View all button style**.
 - **Featured product** offers a selection of [product blocks](Product-Page). **Related products** and **Recently viewed products** are available on the product template.

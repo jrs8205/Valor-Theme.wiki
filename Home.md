@@ -11,7 +11,7 @@ accessories, and other visually driven product brands.
 - 📄 License: https://valortheme.com/license.html
 - 📦 Releases: https://github.com/jrs8205/Valor-Theme/releases
 
-**Valor 3.0.0** is a major update. [Check your settings when moving from 2.x](Upgrading-to-3.0). Download **valor-v3.0.0.zip** and preview the new theme before publishing.
+**Valor 3.0.0** is a major update. [Check your settings when moving from 2.x](Upgrading-to-3.0). Download **valor-v3.0.1.zip** and preview the new theme before publishing.
 
 Choose desktop and mobile text sizes, align headings and copy, edit button and link labels and set the style of arrows and divider lines. Decide how much of a product title to show in a grid. Add video and 3D models to product galleries, or give each collection its own desktop and phone banners.
 
