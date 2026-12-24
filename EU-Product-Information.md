@@ -1,47 +1,15 @@
-# EU Product Information
+# EU product information
 
-Valor 2.2.0 gives you the places to show the price and product information EU
-consumer rules ask for. You stay responsible for what you enter; check the rules
-that apply to your store.
+**Compare-at price label.** Enter wording under **Theme settings → Products → Compare-at price label** or leave it empty. Check the underlying price separately. A label such as “Lowest price in the last 30 days” does not calculate the price. It can appear beside a struck-through price or be available only to screen readers in compact views such as search suggestions.
 
-## Compare-at price label
+**Product safety.** Add this block to the product template. Set **Heading**, **Manufacturer**, **EU responsible person** and **Warnings and safety information**. Connect product-specific details to metafields. **Show product identifiers** can display the product vendor and the selected variant’s SKU and barcode when present. Try a second variant. Choose **Open by default** and set the heading and detail sizes.
 
-When you show a reduced price, EU rules ask for the prior price to be the
-lowest price of the last 30 days. Set your products' compare-at prices to that
-price and enter a label under **Theme settings → Products → Compare-at price
-label**, for example *Lowest price in the last 30 days*.
+You supply the information and check which rules apply to your store. The cart tax note follows the store settings and links to the shipping policy when available.
 
-- The label appears before the struck-through price on product pages, featured
-  products, and product cards.
-- Leave it blank to show no label. Screen readers still hear "Regular price" and
-  "Sale price" with prices.
+## Cart and disclosures
 
-## Product safety block (GPSR)
+Check both the cart page and the drawer. The tax note reflects whether the store includes taxes and duties in prices and what is calculated at checkout.
 
-The EU General Product Safety Regulation asks online listings to show the
-manufacturer, the EU responsible person, product identifiers, and safety
-warnings.
+Open **Product information → Product disclosures**. The 3.0.0 product template includes this block. Add it only if it is missing, as the section allows just one. The block displays applicable notices entered for the product in Shopify, such as a safety warning, for the shopper’s country or region. It stays hidden without applicable notices. Notices marked for the cart can also appear under the item on the cart page and in the drawer.
 
-1. In the Theme Editor, open your product template and add the **Product
-   safety** block.
-2. Fill in **Manufacturer**, **EU responsible person**, and **Warnings and
-   safety information**. Connect
-   them to product metafields so each product shows its own details.
-3. Keep **Show product identifiers** on to list the vendor, SKU, and barcode of the
-   selected variant; they update when the shopper picks another variant.
-4. Choose a **Heading** and whether the block is **open by default**.
-
-The block stays hidden while every field is empty.
-
-## Cart tax note
-
-The cart drawer and cart page say "Taxes included." (or "Duties and taxes
-included.") when your prices include them, and say what is calculated at
-checkout — taxes, discounts, fees, or shipping — based on your store settings.
-"Shipping" links to your shipping policy when you have one.
-
-## Related
-
-- **[[EU Legal Guarantee|EU-Legal-Guarantee]]** — the EU legal guarantee notice
-  and GARAN labels.
-- **[[Product Page|Product-Page]]** — product disclosures and other blocks.
+See [EU legal guarantee](EU-Legal-Guarantee), [Product page](Product-Page) and [Cart](Cart).

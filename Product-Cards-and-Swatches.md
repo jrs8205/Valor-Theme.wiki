@@ -1,64 +1,29 @@
-# Product Cards & Swatches
+# Product cards and swatches
 
-## Colour swatches on cards
+Open **Theme settings → Products → Product cards**. **Product title lines** starts at two. Choose 1, 2, 3, 4 or **Whole product title**. Shortened titles still give the full name to screen readers. Check longer names in Pairs well with too. Lookbook keeps full names and search suggestions keep two lines.
 
-When **Theme settings → Products → Show color swatches** is on, product cards
-show a row of colour swatches for products that have a colour option.
+**Text alignment (desktop)** starts at Left and **Text alignment (mobile)** at Center. Under **Product card text sizes**, adjust the badge, vendor, title, price, compare-at price and unit price. Three more sizes appear when you enable the corresponding feature. For subtitle size, turn on **Show subtitle metafield on product cards**. For rating size, turn on **Show ratings on product cards**. For button size, turn on **Show quick add on product cards**.
 
-Swatches appear when every colour value has one of:
+To give one grid different sizes, turn on **Use own text sizes** in Collection, Search results, Featured collection, Related products, Recently viewed products or the empty cart recommendations in Cart page. Turn on **Show vendor** to see vendor sizes where offered. Card alignment and labels still come from Products.
 
-- a **custom swatch colour** from Theme settings (see below),
-- a native Shopify **colour** or **image swatch** (set in the product's variant
-  options), or
-- a **variant image** for that colour.
+## Color swatches on cards
 
-If a product's colours have none of these, the card shows no swatches (by
-design) rather than empty circles.
+Turn on **Theme settings → Products → Show color swatches on product cards**. As on the product page, every value of an option needs a swatch. Among complete sets, the card prefers the first option it recognizes as a color by name. Otherwise it uses the first complete set in product order, whatever the option is called. If no set is complete, the card shows no swatches.
 
-## In-place swatch swap (1.7.0)
+For each value, Valor checks **Custom swatch colors** first, then Shopify color or image swatches. A variant image can fill in for a missing swatch only if Valor recognizes the option as a color.
 
-Clicking a swatch on a card swaps that card's **image** and **price** to the
-chosen colour **without leaving the page**, and marks the swatch active.
+In **Custom swatch colors**, enter one value per line, for example `Navy: #1f2a44` or `Black and white: #111111, #ffffff`. Two or three colors make a split swatch. Names ignore case.
 
-- Each swatch is still a real link to the product page with that colour
-  selected, so opening it in a new tab (or with JavaScript disabled) works as
-  before.
-- While a colour is selected, the card's hover-image swap is paused so hovering
-  cannot reveal a different colour.
+Valor checks color and size names in every included language at once, regardless of the store language. A word in the option name can match a known term or end with it. For example, “Frame color”, “Rahmenfarbe” and “Ringgröße” work, but “Sizes” does not. In Thai, Japanese, Korean and Chinese names written without spaces, the term can appear anywhere. **Minimal text** and **Boxed (segmented)** apply to recognized size options, including compounds.
 
-No setup is required beyond enabling colour swatches and having colour swatches
-or variant images on your products.
+## Choosing a color
 
-When a colour's variants have different prices, the card shows **From** the
-lowest price for that colour, and the unit price (if any) updates with the
-colour (2.2.0).
+Choosing a swatch updates the card’s picture, price and active swatch without leaving the grid. The hover picture stays out of the way. A link still opens the product with the chosen color, including in another tab. When prices differ within a color, check the From price and the unit price too.
 
-## Custom and multicolour swatches (2.2.0)
+**Swatch shape** offers Circle and Square. **Card swatch size** is separate from **Swatch size** in the product picker.
 
-**Theme settings → Products → Custom swatch colors** sets a swatch for any
-option value, one per line: the name, a colon, then a colour as a hex code or
-colour name.
+## Combined listings
 
-```
-Navy: #1f2a44
-Black and white: #111111, #ffffff
-Tricolour: red, white, blue
-```
+If your store uses Shopify Combined Listings, an option can belong to a sibling product. Choosing it in the product picker or on a card opens that product. For an ordinary card, selecting a swatch can update the picture and price in place.
 
-- Two or three colours make a split swatch for multicolour products.
-- Names match regardless of upper or lower case.
-- A custom colour overrides the native swatch and applies to the product page
-  variant picker, product cards, and colour filters shown as swatches.
-
-## Combined listings (2.2.0)
-
-With Shopify's Combined Listings app (Shopify Plus), an option value can belong
-to a sibling product. Choosing it — in the product page variant picker or on a
-product card swatch — opens that product. Stores without combined listings are
-not affected.
-
-## Swatch shape and size
-
-- **Swatch shape** (circle or square) and **Card swatch size** are set in
-  **Theme settings → Products**. The card size is separate from the larger
-  variant-picker swatch size on the product page.
+See [Product page](Product-Page) and [Product media](Product-Media).

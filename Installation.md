@@ -1,33 +1,20 @@
 # Installation
 
-Valor is delivered as a theme ZIP from [valortheme.com](https://valortheme.com)
-and, from 2.2.0 on, from
-[GitHub Releases](https://github.com/jrs8205/Valor-Theme/releases/latest). Both
-carry the same file; its SHA-256 checksum is listed with each release.
+Download **valor-v3.0.0.zip** from [valortheme.com](https://valortheme.com/) or [GitHub Releases](https://github.com/jrs8205/Valor-Theme/releases/tag/v3.0.0). Use the attached theme ZIP. The source archive includes other files. The [Valor Free License](https://valortheme.com/license.html) covers one Shopify store per download.
 
-## Install the theme
+1. In Shopify admin, go to **Online Store → Themes → Add theme → Upload zip file** and choose the ZIP.
+2. Open the new, unpublished theme in the Theme Editor. Choose your fonts, logo, menus and colors. Open the home page sections and select your own images, collections and products. Save.
+3. Preview a collection, a product with options and the cart on a phone and a computer. Check the languages you sell in. Publish when ready.
 
-1. Download the latest `valor-vx.y.z.zip` from the website or GitHub Releases.
-2. In your Shopify admin, go to **Online Store → Themes**.
-3. Click **Add theme → Upload zip file**, choose the ZIP, and upload.
-4. Valor is added as an **unpublished** theme. Click **Customize** to open the
-   Theme Editor and preview it.
-5. When you are happy, click **Publish**.
+## Updating to 3.0.0
 
-> Always preview a new theme (or an update) on an unpublished copy before
-> publishing to your live store.
+A new upload starts with its own defaults. This major update needs a settings check. If you brought over old templates or settings files, review saved text and the blog post template too. Follow [Upgrading from Valor 2.x](Upgrading-to-3.0) before publishing.
 
-## Update to a new version
+---
 
-Shopify does not update uploaded themes in place, so an update is a new upload:
+**Earlier versions**
 
-1. Upload the new `valor-vx.y.z.zip` as above (it arrives unpublished).
-2. Re-apply your settings and content, or use the Theme Editor to copy over your
-   customizations, then preview.
-3. Publish the updated theme when ready.
-
-Your existing published theme keeps working until you publish the new one, so
-there is no downtime.
+The notes below describe their respective releases. For current button colors see [Buttons, arrows and dividers](Buttons-Arrows-and-Dividers).
 
 ## After updating to 1.7.0
 

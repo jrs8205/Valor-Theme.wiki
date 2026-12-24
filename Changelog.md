@@ -8,6 +8,8 @@ Release ZIPs from 2.2.0 on are also attached to
 
 ## Recent releases
 
+- **3.0.0** — Set desktop and mobile text sizes, align headings and text, edit action labels, choose arrows and adjust dividers. Valor includes English and 30 storefront translations. The editor is fully translated into 19 of them, with translated sample content in the other 11. The EU legal guarantee notice uses official wording in 20 languages. Choose product title length, add video and 3D to galleries and set collection banner images per device. Fixes include empty blog posts, hidden third-level menu links, cart updates and gallery navigation. Cards now show complete swatch sets under any option name, preferring recognized color options. Gallery filtering and size styles recognize translated option names in every included language. [Check settings before publishing](Upgrading-to-3.0).
+
 - **2.3.0** — Lookbook section (a row of looks with product cards that add to
   the cart, four desktop layouts); Footer bar section built from blocks; Footer
   column heading style, folding on phones, Social icons column, and copyright

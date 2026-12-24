@@ -1,75 +1,39 @@
-# Theme Settings
+# Theme settings
 
-Open **Online Store → Themes → Customize → Theme settings** (the gear icon).
+Start in **Theme settings**. For a setting that affects one section or block, open that section or block on its template.
 
-## Help & feedback (2.2.2)
+- **Help and feedback** links to release information, documentation, private questions and the feedback board.
+- **Typography** selects heading and body fonts. **Layout** sets page width and separate desktop and mobile margins.
+- **Brand** holds the logo, transparent header logo, favicon and footer brand information. **Social media** holds account links.
+- **Cart** controls the drawer and its inputs. **Policy** and **Gift card** control text on those pages.
+- **Search** sets up suggestions. **Products** covers badges, card sizes and labels, gallery controls, variant and quantity styles and swatches.
+- **Buttons** covers colors, shape, arrow style and Back to top. **Colors** holds schemes and input corner radius.
+- **EU legal guarantee** holds the shared notice, its links and pop-up settings.
 
-The first group shows the installed Valor version and links to the changelog,
-the documentation, the contact form, and the public
-[feedback board](https://valortheme.com/feedback). The board link fills in your
-Valor version. The group has no settings to save.
+## Page width, header and schemes
 
-## Layout
+Choose **Theme settings → Layout → Page width**. **Compact**, **Standard**, **Wide** and **Full width** leave room for the page margins. **Page margin (desktop)** starts at 20 px and **Page margin (mobile)** at 16 px. Check sections with a separate **Full width** choice too.
 
-- **Page width** — Compact, Standard, Wide, or Full width (2.2.1). Every section
-  follows it; Full width fills the screen, keeping the page margins. Standard was
-  called Narrow before 2.2.1.
-- **Page margin (desktop)** — side margin on screens 750px and wider.
-- **Page margin (mobile)** — side margin on screens under 750px (default 16px),
-  set independently from desktop. Lower values give products more room on phones.
+Under **Colors**, edit one of the four starting schemes. A scheme can fill a row while the content keeps its margins. Choose **Color scheme** where offered. The optional button colors can give two schemes with the same background different buttons.
 
-## Typography
-
-- Heading and body fonts, plus a **Font size scale** that scales all text.
-  Headings keep their relative size.
-
-## Colors
-
-- **Color schemes** — reusable schemes, each a background and a text colour.
-  Four ship out of the box (Default, Subtle, Dark, Accent); add, edit, or remove
-  schemes here. Every section, plus the header, footer, announcement bar, and
-  cart drawer, has its own **Color scheme** setting. Borders and dividers derive
-  from the chosen scheme. From 2.2.1 a section's scheme fills its whole row from
-  edge to edge, and the header's scheme colours the whole header bar and its
-  menu drawer.
-- **Input corner radius** for form fields.
+In **Header**, choose **Use drawer menu on desktop** to put navigation behind the menu button. The desktop menu supports three levels. The first is in the header and the next two are in the ordinary dropdown. Under **Bottom border**, set **Thickness**, **Color** and **Width**. The country and language selectors support keyboard navigation and a choice without JavaScript. The country selector shows a search field only when the store sells to more than nine countries or regions. The search ignores accents and capitalization.
 
 ## Buttons
 
-- Button background, text, and border colours, plus hover colours.
-- **Border width** and **Corner radius**.
-- The **Text link** button style (borderless, underlined) is chosen per section
-  — see **[[Sections]]** — not globally.
-- From 2.3.0 every section with a button can override these colours with its
-  own **Button background**, **Button text**, and **Button border** — see
-  **[[Sections]]**. Buttons use the theme's font instead of the browser's own
-  button font.
+For button background and text, a local choice in a section, slide or Promo grid card takes priority. Next come **Button background** and **Button text** in the color scheme, then **Theme settings → Buttons**. Leave those empty for automatic colors from the scheme or the text over the picture.
 
-## Products
+Set **Button border** locally where available. Under **Buttons**, set hover colors, **Button border thickness** and **Button corner radius**. A local override keeps its colors and dims on hover. **Back to top** has its own position, size, colors, border and label.
 
-- **Show color swatches on product cards** — turn this **on** to show colour
-  swatches on collection, search, and Featured collection cards. Swatches use
-  native Shopify colour/image swatches or the colour's variant image. See
-  **[[Product Cards & Swatches|Product-Cards-and-Swatches]]**.
-- **Card swatch size** and **Swatch shape** (circle or square).
-- **Variant picker** defaults (picker style, size option style, swatch size,
-  quantity style) that sections can inherit.
-- Quick add, ratings, subtitle, and sale-percentage badge options.
-- **Compare-at price label** (2.2.0) — text shown before struck-through
-  compare-at prices, for example "Lowest price in the last 30 days" for EU
-  stores. Blank shows no label. See
-  **[[EU Product Information|EU-Product-Information]]**.
-- **Custom swatch colors** (2.2.0) — one option value per line,
-  `Name: color`, with up to three colours for a split swatch. See
-  **[[Product Cards & Swatches|Product-Cards-and-Swatches]]**.
+## Where to find individual controls
 
-## EU legal guarantee
-
-- **Legal guarantee notice** — upload the official EU notice from the European
-  Commission (PNG, JPG, or SVG, unmodified).
-- **Link text** — defaults to "Your legal guarantee rights".
-- **Information link** — leave blank to link to the Your Europe page in the
-  shopper's language.
-- **Show link in footer** — on by default.
-
-See **[[EU Legal Guarantee|EU-Legal-Guarantee]]**.
+- [Languages and translated defaults](Languages)
+- [Text sizes and alignment](Text-Sizes-and-Alignment)
+- [Buttons, arrows and dividers](Buttons-Arrows-and-Dividers)
+- [Product cards and swatches](Product-Cards-and-Swatches)
+- [Variant and quantity choices](Product-Page) — In **Product information → Variant picker**, the supplied template sets **Picker style** to **Pills** and **Size option style** to **Default**. Choose **Use theme default** for each one you want to set under **Theme settings → Products**.
+- [Product galleries](Product-Media)
+- [Search and filters](Search-and-Filters)
+- [Cart](Cart)
+- [Policies and gift cards](Blog-Pages-and-Gift-Cards)
+- [EU legal guarantee](EU-Legal-Guarantee)
+- [Compare-at price label](EU-Product-Information)

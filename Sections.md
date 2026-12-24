@@ -1,78 +1,28 @@
 # Sections
 
-Valor includes a full set of Online Store 2.0 sections you can add, reorder, and
-configure in the Theme Editor.
+Choose **Add section** on the template you want to edit. Availability depends on the template and section group. A preset can give the same section a different starting layout.
 
-## Home page & content sections
+## Home page and content
 
-- **Image banner** — hero image with heading, text, and up to two buttons.
-- **Slideshow** — rotating slides with text and buttons.
-- **Featured collection** — a row/grid of products, with an optional full-width
-  layout and a "View all" link.
-- **Collection list** — link out to multiple collections.
-- **Featured product** — a single product with the full product-page toolkit.
-- **Video** — YouTube, Vimeo, or uploaded video. It can show hero-style
-  **overlay content** (heading, subheading, and buttons) on top of the video,
-  with nine-position placement, an optional text box, and a darkening overlay.
-  The **Video hero** preset sets up a full-width autoplaying hero in one click.
-- **Lookbook** (2.3.0) — a sideways row of looks with product cards that add to
-  the cart. See **[[Lookbook]]**.
-- **Image with text**, **Rich text**, **Icon columns**, **Collapsible content**,
-  **Testimonials**, **Logo list**, **Marquee**, **Newsletter**, **Promo grid**,
-  **Shop the look**, **Countdown timer**, **Separator**, and **Custom Liquid**.
+- **Image banner**, **Slideshow** and **Promo grid** put calls to action alongside photography. Set colors per slide or card where available.
+- **Video** accepts Shopify video, YouTube or Vimeo. **Video hero** is another preset for Video. A video a shopper started pauses under the cart drawer, menu or search.
+- **Featured collection** can show a grid with a View all button. **Collection list** links to chosen collections. Set **Collection title alignment**, **Shop now text**, **Shop now alignment** and **Show arrow**. For View all, choose **View all button style**.
+- **Featured product** offers a selection of [product blocks](Product-Page). **Related products** and **Recently viewed products** are available on the product template.
+- [Lookbook](Lookbook) pairs photographs with product cards. **Shop the look** places points on an image.
+- Other choices include **Image with text**, **Rich text**, **Icon columns**, **Collapsible content**, **Testimonials**, **Logo list**, **Marquee**, **Newsletter**, **Contact form**, **Countdown timer**, **Separator** and **Custom Liquid**.
 
-## Footer
+## Header and footer
 
-The **Footer** section and the **Footer bar** section (2.3.0), a bar of blocks
-above or below the Footer. See **[[Footer]]**.
+Choose **Theme settings → Layout → Page width**. **Compact**, **Standard**, **Wide** and **Full width** leave room for the page margins. **Page margin (desktop)** starts at 20 px and **Page margin (mobile)** at 16 px. Check sections with a separate **Full width** choice too.
 
-## Colour schemes
+Under **Colors**, edit one of the four starting schemes. A scheme can fill a row while the content keeps its margins. Choose **Color scheme** where offered. The optional button colors can give two schemes with the same background different buttons.
 
-Every section has a **Color scheme** setting that picks one of the schemes
-defined in **Theme settings → Colors** — for example a dark band or a subtly
-tinted highlight section. The scheme fills the section's whole row from edge to
-edge, while the content stays within the page width.
+In **Header**, choose **Use drawer menu on desktop** to put navigation behind the menu button. The desktop menu supports three levels. The first is in the header and the next two are in the ordinary dropdown. Under **Bottom border**, set **Thickness**, **Color** and **Width**. The country and language selectors support keyboard navigation and a choice without JavaScript. The country selector shows a search field only when the store sells to more than nine countries or regions. The search ignores accents and capitalization.
 
-## Header
+Use the footer group for [Footer and Footer bar](Footer).
 
-- **Use drawer menu on desktop** (2.2.1) — the menu links move behind a menu
-  button at the start of the header, which opens the menu in a drawer, as on
-  phones. Search, account, cart, and the country and language selectors stay in
-  the header.
-- **Bottom border** (2.2.1) — **Thickness** 0–6 px (0 removes the line) and
-  **Color** (empty uses the colour scheme's border colour).
-- The menu drawer shows up to three menu levels. Mega menu links and promos
-  appear in the drawer too.
-- **Search panel** (2.3.0) — the search icon opens the field and its results as
-  a centred column, as wide as the field on the search page. On phones the
-  results use the whole width and the close button sits beside the field.
+## Editing and previewing
 
-## Button styles
+Select a slide, announcement, Lookbook look, desktop Mega menu, Pop-up, Collapsible row or folded Footer column to preview it while editing. Selected slides and announcements pause. Open search, filters and pickup yourself. Check the storefront preview after saving.
 
-Sections with buttons — Image banner, Slideshow, Rich text, Image with text,
-Promo grid, and the "View all" buttons on Featured collection and Collection
-list — offer three button styles:
-
-- **Solid** — filled button.
-- **Outline** — bordered button.
-- **Text link** — borderless, underlined text link, a clean editorial style for
-  secondary calls to action.
-
-Add to cart and checkout buttons always stay as solid/outline buttons for
-usability.
-
-## Button colours (2.3.0)
-
-Buttons take their colours from **Theme settings → Buttons**, and from the
-colour scheme where those are empty. Every section with a button also has three
-optional colours under its colour scheme — **Button background**, **Button
-text**, and **Button border** — that apply to that section only. In the
-Slideshow they are set for each slide and in the Promo grid for each card.
-Leave them empty to keep the theme's buttons. A section with its own colours
-keeps them when the pointer is on the button.
-
-**Buttons over a picture.** In the Image banner and the Video section when the
-text sits on the picture, and on Promo grid cards, a button that takes its
-colour from the colour scheme is drawn in the colour of the text over the
-picture, so the heading and the buttons match. Colours set in **Theme settings
-→ Buttons** or in the section are used as they are.
+See [Text sizes and alignment](Text-Sizes-and-Alignment) and [Buttons, arrows and dividers](Buttons-Arrows-and-Dividers).

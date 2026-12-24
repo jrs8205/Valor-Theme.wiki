@@ -1,48 +1,36 @@
 # FAQ
 
+### How do I update from 2.x?
+
+Upload **valor-v3.0.0.zip** as a new, unpublished theme. A new upload starts with its own defaults. Check sizes and lines. If you brought over old templates or settings files, check saved text and the blog post template too. Follow [Upgrading from Valor 2.x](Upgrading-to-3.0) before publishing.
+
 ### Where do I report a bug or suggest an idea?
 
-On the public [feedback board](https://valortheme.com/feedback). No account is
-needed, and others can add to a post and vote. From 2.2.2, **Theme settings →
-Help & feedback** in the Theme Editor links to it with your Valor version
-filled in. Private questions go through the
-[contact form](https://valortheme.com/#contact).
+Choose **Theme settings → Help and feedback** to open the [feedback board](https://valortheme.com/feedback) with the theme version filled in. Use the [contact form](https://valortheme.com/#contact) for private questions.
 
-### After updating to 2.3.0, the buttons on my banner changed colour
+### Why is an English heading still showing?
 
-From 2.3.0 a button over a picture — in the Image banner and the Video section
-when the text sits on the picture, and on Promo grid cards — takes the colour
-of the text over the picture when its colour comes from the colour scheme. To
-choose the colours yourself, set **Button background**, **Button text**, and
-**Button border** in that section (per slide or card in the Slideshow and the
-Promo grid), or in **Theme settings → Buttons** for the whole theme. See
-**[[Sections]]**.
+The store may have saved the words in a template. Empty fields can use translated defaults where the help says so. Translate saved headings such as Quick links as content if clearing them hides the heading. See [Languages](Languages).
+
+### Why did a button on my banner change color?
+
+Check the button settings in the section, slide or card, then its color scheme and **Theme settings → Buttons**. Automatic colors over a picture can follow the text there. See [Buttons, arrows and dividers](Buttons-Arrows-and-Dividers).
 
 ### Can I add the variant to a Lookbook card?
 
-Yes. Fill in the look's **Variant** with the variant ID, or paste a product link
-that contains `?variant=`. The card then names that variant, shows its price,
-and adds it to the cart. See **[[Lookbook]]**.
+Yes. Enter the ID or a product link containing `?variant=` in **Variant**. Check availability, selling plans and quantity rules. See [Lookbook](Lookbook).
 
 ### Colour swatches aren't showing on my product cards
 
-1. Turn on **Theme settings → Products → Show color swatches**.
-2. Make sure each colour value has a native Shopify colour/image swatch or a
-   variant image. Cards hide swatches when a colour has none of these.
+Turn on **Show color swatches on product cards** in **Theme settings → Products**. Every value of one option needs a swatch. Check **Custom swatch colors** first, then Shopify color or image swatches. A variant image can fill a gap only for an option recognized as a color. If no option has a complete set, the row stays hidden. See [Product cards and swatches](Product-Cards-and-Swatches) for how Valor chooses between sets.
 
-See **[[Product Cards & Swatches|Product-Cards-and-Swatches]]**.
+### Why are my gallery images not grouped by color?
 
-### The "Filter images by colour" gallery isn't grouping images
+Check the option name. **Filter gallery images by color** recognizes color names in every included language, including compounds. An option can have swatches on its card without being recognized as a color. Turn on the setting and start the alt text with the color value. Images without a match stay visible. See [Product media](Product-Media).
 
-Name each image's ALT text starting with the colour (e.g. "Navy hero"). Colour
-matching ignores separators, so `Navy-White` / `Navy White` / `Navy/White` all
-match.
+### Why is the full description still visible?
 
-### The description "truncate / word limit" doesn't seem to cut anything
-
-Truncation only trims when the description has more words than the limit. Short
-descriptions (a few words) won't visibly truncate at the default limit — lower
-the word limit below the description length to see it.
+In **Featured product → Description**, choose **Display style → Always visible**, enable **Truncate description** and set **Word limit (when truncated)** below the word count. The default is 30. The full product page has a different Description block.
 
 ### After updating to 1.7.0, some section buttons look different
 
@@ -60,12 +48,9 @@ edge.
 Adjust **Theme settings → Layout → Page margin (mobile)** (default 16px),
 independently from the desktop margin.
 
-### Where do I get the EU legal guarantee notice, and can I use the SVG file?
+### Where do I get the EU legal guarantee notice?
 
-Download it from the European Commission in your store's language and upload it
-unmodified in **Theme settings → EU legal guarantee**. PNG, JPG, and SVG files
-all work (the English version is published as SVG). See
-**[[EU Legal Guarantee|EU-Legal-Guarantee]]**.
+Use the European Commission link under **Theme settings → EU legal guarantee**. Upload the official color image unchanged. The uploaded image stays the same when shoppers switch languages. See [EU legal guarantee](EU-Legal-Guarantee).
 
 ### A discount code "can't be applied to your cart", but it works on its own
 
@@ -77,10 +62,7 @@ customer, minimum-purchase, and market eligibility.
 
 ### Does Valor support right-to-left languages?
 
-Yes, from 2.2.0. When your store runs in Arabic, Hebrew, or Urdu, the layout
-mirrors automatically: the cart drawer opens from the left, the mobile menu from
-the right, and arrows, sliders, galleries, and text alignment follow the reading
-direction. **Left** and **Right** alignment settings follow it too.
+Valor mirrors the layout for Arabic, Hebrew and Urdu. Add translations for these languages separately. Drawers and directional arrows follow the reading direction, as do Left and Right alignment choices. See [Languages](Languages).
 
 ### The cart says "Taxes included." — where does that come from?
 
@@ -90,13 +72,9 @@ calculated at checkout. "Shipping" links to your shipping policy when you have
 one. To change the wording, use **Online Store → Themes → Edit default theme
 content** and search for "tax note".
 
-### Can each collection have its own banner video?
+### Can each collection have its own banner images and videos?
 
-Yes, from 2.2.1. Add the collection metafields `custom.banner_video` and
-`custom.banner_video_mobile` (type File, videos) under **Settings → Metafields
-and metaobjects → Collections**, then upload the videos on the collection's page.
-Valor uses them automatically; the videos chosen in the Theme Editor stay the
-default for the other collections. See **[[Collection Page|Collection-Page]]**.
+Yes. Choose separate images and videos for desktop and phone. A single valid banner file on a collection replaces the whole shared set for that collection. Follow [Collection page](Collection-Page) to set up the four file fields.
 
 ### My dark section's colour now reaches the screen edges
 
